@@ -1,0 +1,6 @@
+{
+  "name": "ShareAudit — Phân tích & Lọc trùng Lượt Share Facebook",
+  "description": "Công cụ chuẩn hóa URL, lọc trùng lượt chia sẻ Facebook, gom nhóm theo Group ID và xuất báo cáo phân tích 2 tab chuẩn mẫu (Tab 1 Chi tiết & Tab 2 Thống kê).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
